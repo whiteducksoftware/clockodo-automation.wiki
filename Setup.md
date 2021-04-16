@@ -1,5 +1,3 @@
-## Setup
-
 ![](https://www.bilder-upload.eu/upload/dbda11-1618556446.png)
 
 1. Choose your subscription
