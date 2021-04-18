@@ -5,7 +5,7 @@
 3. Choose a nearby region 
 4. Go to https://my.clockodo.com/en/users/editself/
 
-> On the bottom side of the page can you find the API-Key-Generator.
+> On the bottom side of the page you can find the API-Key-Generator.
 > Request a new API key and copy it. Now you have your **ClockodoApiUser: [E-Mail-Adresse]** and the **ClockodoApiKey: [API-Key]** (from step 4)
 
-5. Click on Review + Create wait for the validation and create your Clockodo-Automation Backup.
+5. Click on Review + Create, wait for the validation, and create your Clockodo-Automation Backup.
