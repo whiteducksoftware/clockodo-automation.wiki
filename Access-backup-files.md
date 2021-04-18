@@ -1,5 +1,4 @@
-If we want to access .csv (Backup files) we need to go first to our Clockodo-automation resources. 
-After that Click on the Storage Account 
+If we want to access .csv (Backup files) we first need to go to our Clockodo-automation resources. Then click on the storage account
 
 ![](https://www.bilder-upload.eu/upload/caaf20-1618755045.png)
 
@@ -11,6 +10,6 @@ Click on "backups".
 
 ![](https://www.bilder-upload.eu/upload/404762-1618755723.png)
 
-Now you can access and Download all your Backup files.
+Now you can access and download all your Backup files.
 
 ![](https://www.bilder-upload.eu/upload/9faa7b-1618756303.png)
