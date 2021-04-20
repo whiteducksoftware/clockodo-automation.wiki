@@ -1,15 +1,13 @@
-If we want to access .csv (Backup files) we first need to go to our Clockodo-automation resources. Then click on the storage account
+For accessing your backup data via the Azure Portal, navigate to the resource group specified during deployment. It will contain all the deployed resources.
 
-![](https://www.bilder-upload.eu/upload/caaf20-1618755045.png)
+Click on your storage account
 
-Now scroll down to Blob Service and click on Container.
+![](assets/resource-group.png)
 
-![](https://www.bilder-upload.eu/upload/b236a5-1618755597.png)
+Navigate to your containers and open the "backup" container. Either from the "Overview" or "Containers" blade
 
-Click on "backups".
+![](assets/containers.png)
 
-![](https://www.bilder-upload.eu/upload/404762-1618755723.png)
+From here you can download your backup data as .csv files
 
-Now you can access and download all your Backup files.
-
-![](https://www.bilder-upload.eu/upload/9faa7b-1618756303.png)
+![](assets/download.png)
